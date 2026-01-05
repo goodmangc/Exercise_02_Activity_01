@@ -1,3 +1,17 @@
+/*
+George Goodman 2026-01-05
+
+Turn on an LED when a button is pressed; turn it off when released.
+
+The LED circuit consists of an LED and a current-limiting resistor 
+(R1, about 330 Ohms). The LED positive terminal is connected to 
+GPIO_NUM_10; R1 connects the LED negative terminal to ground.
+
+The button circuit is active high and consists of a SPST momentary 
+pushbutton switch (S2) and a pull down resistor (R3, about 1K). S2 
+connects GPIO_NUM_4 to VDD; R2 connects GPIO_NUM_4 to ground. 
+*/
+
 #include <stdio.h>
 #include "driver/gpio.h"
 #include "freertos/FreeRTOS.h"
